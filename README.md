@@ -1,5 +1,7 @@
 # Professional-Portfolio
 
+> **This portfolio has moved to [amklenk.github.io](https://amklenk.github.io/).** The old site at amklenk.github.io/Professional-Portfolio now forwards there. The original pages remain in this repository's git history.
+
 ## Description
 
 The Professional Portfolio project was created as a demonstration of Amanda Klenk's experience and abilities to potential employers and collaborators. It contains a detailed about section with a recent photo, a portfolio section with links to each of her projects, and a contact section with links to each contact method.
